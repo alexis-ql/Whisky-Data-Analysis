@@ -8,7 +8,7 @@ This project explores whisky data fro multiple datasets. I used SQL to analyze w
 
 # Dataset
 
-This project uses multiple CSV datasets from Global Whisky Market & Reviews Dataset ploaded to Kaggle by Kuldeep Jangra.
+This project uses multiple CSV datasets from Global Whisky Market & Reviews Dataset uploaded to Kaggle by Kuldeep Jangra.
 
 # Analysis
 
